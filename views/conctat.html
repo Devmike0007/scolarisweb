@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Nous Contacter | Scolaris - Entreprise de construction</title>
+    <meta name="description" content="Contactez Scolaris pour vos projets de construction. Nous vous répondons rapidement pour discuter de vos besoins.">
+    <meta name="author" content="Scolaris">
+</head>
+<body>
+    <header>
+        <div>
+            <a href="index.html">Scolaris</a>
+        </div>
+        <nav>
+            <a href="service.html">Services</a>
+            <a href="projects.html">Projets</a>
+            <a href="apropos.html">À propos</a>
+            <a href="conctat.html">Contact</a>
+        </nav>
+        <a href="conctat.html">Nous contacter</a>
+    </header>
+
+    <section id="contact-intro">
+        <h1>Nous Contacter</h1>
+        <p>Vous avez une question ou un projet ? N'hésitez pas à nous contacter. Notre équipe vous répondra dans les meilleurs délais.</p>
+    </section>
+
+    <section id="contact-methods">
+        <h2>Moyens de Contact</h2>
+        
+        <article>
+            <h3>Téléphone</h3>
+            <p><strong>Tel:</strong> +33 1 23 45 67 89</p>
+            <p><strong>Horaires:</strong> Lundi - Vendredi, 9h - 18h</p>
+            <p><strong>Samedi:</strong> 9h - 12h</p>
+            <p><strong>Fermé le dimanche</strong></p>
+        </article>
+
+        <article>
+            <h3>Email</h3>
+            <p><strong>Email général:</strong> info@scolaris.com</p>
+            <p><strong>Devis:</strong> devis@scolaris.com</p>
+            <p><strong>Urgences:</strong> urgences@scolaris.com</p>
+            <p>Temps de réponse : 24 à 48 heures</p>
+        </article>
+
+        <article>
+            <h3>Adresse</h3>
+            <p>Scolaris SARL</p>
+            <p>123 Rue de la Construction</p>
+            <p>75000 Paris, France</p>
+            <p>Tél: +33 1 23 45 67 89</p>
+        </article>
+
+        <article>
+            <h3>Horaires d'Ouverture</h3>
+            <p><strong>Lundi - Vendredi:</strong> 9h - 12h / 14h - 18h</p>
+            <p><strong>Samedi:</strong> 9h - 12h</p>
+            <p><strong>Dimanche et jours fériés:</strong> Fermé</p>
+            <p>Pour les urgences, contactez-nous au +33 1 23 45 67 91</p>
+        </article>
+    </section>
+
+    <section id="contact-form">
+        <h2>Formulaire de Contact</h2>
+        <p>Remplissez ce formulaire et nous vous recontacterons dans les plus brefs délais.</p>
+
+        <form method="POST" action="/api/contact">
+            <fieldset>
+                <legend>Vos Informations</legend>
+                
+                <label for="name">Nom complet *</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email *</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="phone">Téléphone</label>
+                <input type="tel" id="phone" name="phone">
+
+                <label for="company">Entreprise / Société</label>
+                <input type="text" id="company" name="company">
+            </fieldset>
+
+            <fieldset>
+                <legend>Votre Projet</legend>
+                
+                <label for="subject">Sujet *</label>
+                <select id="subject" name="subject" required>
+                    <option value="">-- Sélectionnez un sujet --</option>
+                    <option value="new-construction">Construction neuve</option>
+                    <option value="renovation">Rénovation</option>
+                    <option value="extension">Extension</option>
+                    <option value="other">Autre demande</option>
+                    <option value="quote">Demande de devis</option>
+                </select>
+
+                <label for="message">Message *</label>
+                <textarea id="message" name="message" rows="8" required></textarea>
+
+                <label for="budget">Budget estimé</label>
+                <select id="budget" name="budget">
+                    <option value="">-- Non spécifié --</option>
+                    <option value="10k-50k">10 000 - 50 000 €</option>
+                    <option value="50k-100k">50 000 - 100 000 €</option>
+                    <option value="100k-500k">100 000 - 500 000 €</option>
+                    <option value="500k+">Plus de 500 000 €</option>
+                </select>
+
+                <label for="timeline">Délai du projet</label>
+                <select id="timeline" name="timeline">
+                    <option value="">-- Sélectionnez un délai --</option>
+                    <option value="urgent">Urgent (moins d'1 mois)</option>
+                    <option value="3months">3 mois</option>
+                    <option value="6months">6 mois</option>
+                    <option value="1year">1 an ou plus</option>
+                </select>
+            </fieldset>
+
+            <fieldset>
+                <legend>Préférences de Contact</legend>
+                
+                <label for="contact-method">Moyen de contact préféré *</label>
+                <select id="contact-method" name="contact-method" required>
+                    <option value="">-- Sélectionnez --</option>
+                    <option value="phone">Téléphone</option>
+                    <option value="email">Email</option>
+                    <option value="both">Téléphone et Email</option>
+                </select>
+
+                <label>
+                    <input type="checkbox" name="newsletter" value="yes">
+                    Recevoir nos actualités et offres promotionnelles
+                </label>
+
+                <label>
+                    <input type="checkbox" name="privacy" value="yes" required>
+                    J'accepte la politique de confidentialité *
+                </label>
+            </fieldset>
+
+            <button type="submit">Envoyer ma demande</button>
+            <button type="reset">Réinitialiser</button>
+        </form>
+    </section>
+
+    <section id="faq">
+        <h2>Questions Fréquemment Posées</h2>
+        
+        <article>
+            <h3>Combien de temps pour avoir un devis ?</h3>
+            <p>Nous vous proposons généralement un devis dans un délai de 5 à 10 jours après visite du site. Pour les petits travaux, ce délai peut être réduit.</p>
+        </article>
+
+        <article>
+            <h3>Proposez-vous des délais de paiement ?</h3>
+            <p>Oui, nous proposons plusieurs options de paiement adaptées à vos besoins. Celles-ci seront discutées lors de votre première consultation.</p>
+        </article>
+
+        <article>
+            <h3>Êtes-vous assuré ?</h3>
+            <p>Oui, nous sommes entièrement assuré avec une responsabilité civile professionnelle complète. Nous disposons également d'une garantie décennale.</p>
+        </article>
+
+        <article>
+            <h3>Travaillez-vous en dehors de la région parisienne ?</h3>
+            <p>Oui, nous intervons dans toute la France pour les projets importants. Contactez-nous pour connaître nos zones d'intervention.</p>
+        </article>
+
+        <article>
+            <h3>Quel est votre délai de mise en œuvre ?</h3>
+            <p>Cela dépend de la complexité du projet. Les petits travaux peuvent démarrer rapidement tandis que les chantiers plus importants nécessitent une meilleure organisation.</p>
+        </article>
+
+        <article>
+            <h3>Livrez-vous les clés en main ?</h3>
+            <p>Oui, nous proposons la maîtrise d'ouvrage complète pour que vous n'ayez à vous soucier de rien. Nous gérons tous les détails du projet.</p>
+        </article>
+    </section>
+
+    <section id="cta">
+        <h2>Prêt à commencer votre projet ?</h2>
+        <p>Contactez-nous dès aujourd'hui pour une première consultation gratuite</p>
+        <a href="#contact-form">Remplir le formulaire</a>
+    </section>
+
+    <section id="office-locations">
+        <h2>Nos Bureaux</h2>
+        
+        <article>
+            <h3>Siège Social - Paris</h3>
+            <p>123 Rue de la Construction</p>
+            <p>75000 Paris, France</p>
+            <p>Tel: +33 1 23 45 67 89</p>
+        </article>
+
+        <article>
+            <h3>Agence Lyon</h3>
+            <p>456 Avenue du Progrès</p>
+            <p>69000 Lyon, France</p>
+            <p>Tel: +33 4 12 34 56 78</p>
+        </article>
+
+        <article>
+            <h3>Agence Marseille</h3>
+            <p>789 Boulevard Méditerranée</p>
+            <p>13000 Marseille, France</p>
+            <p>Tel: +33 4 91 23 45 67</p>
+        </article>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Scolaris. Tous droits réservés.</p>
+    </footer>
+</body>
+</html>
